@@ -1,0 +1,1 @@
+Details page to link to
